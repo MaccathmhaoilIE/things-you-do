@@ -1,5 +1,7 @@
 # Things you do
 
+**Using it:** [the quick guide for RemoteFM1](docs/GUIDE.md) covers every page and control.
+
 An FM-1 firmware for [RemoteFM1](https://github.com/Quixotic7/RemoteFM1IOS) (an `.rfm1` file) that plays the light
 voice (QUALITY LO, "Potato") of Idle Foundry's [CA-72](https://github.com/idlefoundry/ca-72), a circuit model of a
 1970s monophonic synthesizer. The CA-72's DSP is used **unmodified**: the `ca72` crate at commit `bd7f5ad`, as a git
