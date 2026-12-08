@@ -1,0 +1,19 @@
+[package]
+name = "ca72"
+description = "CA-72's real-time circuit models (vendored from idlefoundry/ca-72 at bd7f5ad, with a LITE filter rate added for Things you do)"
+version = "0.3.2"
+edition = "2024"
+rust-version = "1.97"
+license = "GPL-3.0-or-later"
+publish = false
+
+[features]
+profile = []
+twins = []
+count = []
+
+[dependencies]
+libm = "0.2"
+
+[lints.rust]
+unsafe_code = "deny"

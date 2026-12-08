@@ -1,0 +1,13 @@
+# The .rfm1 build (tools/build.sh, tools/build.ps1): wasm32-unknown-unknown with std rebuilt for exactly the
+# WebAssembly wasm3 0.5.0 runs (RemoteFM1 docs/RFM1-FORMAT.md 6): the MVP, mutable globals, sign-extension,
+# non-trapping float-to-int and bulk memory's copy / fill. No reference types, SIMD, threads, multi-memory.
+# One fixed linear memory of 8 MiB (no memory.grow) with a 1 MiB stack inside it.
+[target.wasm32-unknown-unknown]
+rustflags = [
+    "-Ctarget-cpu=mvp",
+    "-Ctarget-feature=+mutable-globals,+sign-ext,+nontrapping-fptoint,+bulk-memory",
+    "-Clink-arg=--initial-memory=8388608",
+    "-Clink-arg=--max-memory=8388608",
+    "-Clink-arg=-zstack-size=1048576",
+    "-Clink-arg=--gc-sections",
+]

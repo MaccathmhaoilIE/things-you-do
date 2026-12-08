@@ -1,0 +1,28 @@
+# Things you do: the CA-72's light voice (Idle Foundry, GPL-3.0-or-later) as an FM-1 firmware
+# for RemoteFM1 (.rfm1, format version 1, fm1core ABI 6). M1: one voice, measured.
+[package]
+name = "model-dee"
+version = "0.10.1"
+edition = "2024"
+rust-version = "1.97"
+license = "GPL-3.0-only"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# The CA-72's real-time models, unmodified, at the commit the feasibility report inspected.
+ca72 = { path = "vendor/ca72" }
+libm = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+debug = false
+
+# Native tests render seconds of audio.
+[profile.dev]
+opt-level = 3
