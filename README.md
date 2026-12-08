@@ -1,5 +1,18 @@
 # Things you do
 
+An FM-1/RemoteFM1 synth running CA-72, Idle Foundry's open-source circuit model of the Minimoog Model D. Same
+oscillators, ladder filter and envelopes as the Model D, but polyphonic (10 voices), with unison, detune, stereo,
+4 LFOs and an arpeggiator. Lighter quality modes fit an iPhone. Not affiliated with Moog. GPL-3.0.
+
+## Download
+
+**[Get the latest release](https://github.com/MaccathmhaoilIE/things-you-do/releases/latest)**: under **Assets**,
+download **`things-you-do-<version>-rfm1.zip`** (not the "Source code" files, which are this repository's code).
+
+1. On your iPhone, open the zip in the Files app: it unpacks `things-you-do-<version>.rfm1` beside it.
+2. Tap the `.rfm1` to open it in RemoteFM1, or in RemoteFM1 use **Firmware › Add firmware…** and choose it.
+3. Select **Things you do** under Imported, then read [the quick guide](docs/GUIDE.md) for the controls.
+
 **Using it:** [the quick guide for RemoteFM1](docs/GUIDE.md) covers every page and control.
 
 An FM-1 firmware for [RemoteFM1](https://github.com/Quixotic7/RemoteFM1IOS) (an `.rfm1` file) that plays the light
