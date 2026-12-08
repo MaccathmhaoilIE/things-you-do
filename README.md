@@ -6,8 +6,10 @@ oscillators, ladder filter and envelopes as the Model D, but polyphonic (10 voic
 
 ## Download
 
-**[Get the latest release](https://github.com/MaccathmhaoilIE/things-you-do/releases/latest)**: under **Assets**,
-download **`things-you-do-<version>-rfm1.zip`** (not the "Source code" files, which are this repository's code).
+**[Download things-you-do-0.10.1-rfm1.zip](https://github.com/MaccathmhaoilIE/things-you-do/raw/main/firmware/things-you-do-0.10.1-rfm1.zip)**
+(the firmware, 111 KB; also in the [firmware folder](firmware/) and on the
+[releases page](https://github.com/MaccathmhaoilIE/things-you-do/releases/latest) under **Assets**). The "Source code"
+zips GitHub adds to a release are this repository's code, not the firmware.
 
 1. On your iPhone, open the zip in the Files app: it unpacks `things-you-do-<version>.rfm1` beside it.
 2. Tap the `.rfm1` to open it in RemoteFM1, or in RemoteFM1 use **Firmware › Add firmware…** and choose it.
